@@ -1,6 +1,6 @@
 Custom DWA Local Planner (ROS 2 Humble, TurtleBot3)
 
-This package implements a Dynamic Window Approach (DWA) local planner from scratch for TurtleBot3 in Gazebo.
+This package implements a Dynamic Window Approach (DWA) local planner for TurtleBot3 in Gazebo.
 The planner samples velocity commands (v, w) within acceleration and velocity constraints, simulates short trajectories, evaluates them by goal distance, obstacle clearance, velocity preference, and smoothness, then publishes the best command to /cmd_vel.
 Candidate and best trajectories are published as RViz markers for visualization.
 
