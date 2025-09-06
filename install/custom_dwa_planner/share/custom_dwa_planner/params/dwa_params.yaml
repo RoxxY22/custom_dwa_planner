@@ -1,0 +1,32 @@
+/**:
+  ros__parameters:
+    # --- Timing ---
+    control_rate: 10.0        # Hz, how often to compute cmd_vel
+    dt: 0.1                   # s, time step for trajectory rollout
+    sim_time: 2.0             # s, forward simulation horizon
+
+    # --- Velocity limits ---
+    v_min: 0.0                # m/s
+    v_max: 0.26               # m/s (TurtleBot3 Burger limit)
+    w_min: -1.82              # rad/s
+    w_max: 1.82               # rad/s
+    acc_lim_v: 2.5            # m/s^2
+    acc_lim_w: 3.2            # rad/s^2
+
+    # --- Sampling ---
+    num_samples_v: 5
+    num_samples_w: 10
+
+    # --- Robot footprint ---
+    robot_radius: 0.105       # m (TurtleBot3 Burger approx)
+
+    # --- Cost weights ---
+    w_heading: 1.0
+    w_obstacle: 1.5
+    w_velocity: 0.2
+    w_smooth: 0.2
+
+    # --- Safety distances ---
+    collision_threshold: 0.12  # m
+    slowdown_dist: 0.5         # m
+    goal_tolerance: 0.1        # m
